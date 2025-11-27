@@ -29,7 +29,7 @@
     "devDependencies": {
         "@fluxly/prettier": "*",
         "@fluxly/typescript": "*",
-        "eslint": "^9.0.0",
+        "eslint": "^9.39.1",
         "prettier": "^3.3.3",
         "typescript": "^5.5.4"
     }

@@ -31,7 +31,7 @@
         "@fluxly/eslint": "*",
         "@fluxly/typescript": "*",
         "@types/culori": "^2.0.4",
-        "eslint": "^9.0.0",
+        "eslint": "^9.39.1",
         "typescript": "^5.5.4"
     },
     "dependencies": {
