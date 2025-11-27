@@ -16,7 +16,7 @@
         "@fluxly/eslint": "*",
         "@fluxly/typescript": "*",
         "@types/bun": "latest",
-        "eslint": "^9.0.0",
+        "eslint": "^9.39.1",
         "typescript": "^5.5.4"
     },
     "peerDependencies": {
